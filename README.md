@@ -16,6 +16,34 @@ Find and relink missing files across one or all open InDesign documents, with su
 - Use Restore Defaults to reset the search limits. Partial searches require an explicit choice for every replacement.
 - Cancel a search or stop applying changes, then inspect and save a detailed results report.
 
+## See it in action
+
+Open any image to view it at full size.
+
+### Flexible search settings
+
+Choose documents, repair or replace links, search subfolders, select file formats, and set search limits.
+
+[![InDesign Relinker Search, File Formats, and Search Limits tabs with annotated controls.](images/main-ui.jpg)](images/main-ui.jpg)
+
+### Review before you relink
+
+Review proposed changes, inspect match details, and apply only the changes you approve.
+
+[![Review link changes dialog showing ready links, duplicate matches, an alternate extension, and unresolved files.](images/review-dialog.jpg)](images/review-dialog.jpg)
+
+### Choose the right match
+
+Compare folder locations when the same filename appears more than once, then confirm your replacement.
+
+[![Two candidates with the same filename in different folders, with one selected for replacement.](images/multiple-matches-dialog.jpg)](images/multiple-matches-dialog.jpg)
+
+### Know what changed
+
+Inspect the results and save a detailed report of the run.
+
+[![Relinker results report with successful relinks, unchanged links, search statistics, file paths, and Save report button.](images/report-dialog.jpg)](images/report-dialog.jpg)
+
 ## Installation
 
 1. On the release page, expand **Assets** and download **indesign-relinker.zip**.
