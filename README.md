@@ -4,7 +4,7 @@ Find and relink missing files across one or all open InDesign documents, with su
 
 [Download latest release](https://github.com/JeremyLHoward/InDesign-Relinker/releases/latest) · [Project page](https://jeremylhoward.github.io/indesign-relinker/)
 
-**Version 2.0.0** · Published December 8, 2026.
+**Version 2.0.1** · Published December 9, 2026.
 
 ## What it does
 
@@ -15,6 +15,12 @@ Find and relink missing files across one or all open InDesign documents, with su
 - Set folder, entry, and time limits; remember those limits, subfolder depth, and recursion choice between sessions.
 - Use Restore Defaults to reset the search limits. Partial searches require an explicit choice for every replacement.
 - Cancel a search or stop applying changes, then inspect and save a detailed results report.
+
+## What’s new in v2.0.1
+
+Dialogs now use the centered “by Jeremy Howard” byline, a thin footer divider, and the website above the version at the left of the action buttons. The replacement picker and progress windows use the same treatment. Relinking behavior is unchanged.
+
+The images below show v2.0.0; their branding predates this update.
 
 ## See it in action
 
@@ -93,7 +99,7 @@ Cancellation and the time limit take effect between filesystem or InDesign opera
 
 ## Compatibility and verification
 
-Requires desktop Adobe InDesign with ExtendScript support. Development included hands-on InDesign use on macOS and simulated checks of matching, limits, cancellation, settings, and UI callbacks. Windows has not been tested. The final encoded artifact was checked for encoding, wrapper syntax, and package integrity without running it in InDesign. Start with a copy of a document before using it on production work.
+Requires desktop Adobe InDesign with ExtendScript support. Development included hands-on InDesign use on macOS and simulated checks of matching, limits, cancellation, settings, and UI callbacks. Windows has not been tested. The v2.0.1 branding has not been visually tested in InDesign. The final encoded artifact was checked for encoding, wrapper syntax, and package integrity without running it in InDesign. Start with a copy of a document before using it on production work.
 
 ## Package contents
 
